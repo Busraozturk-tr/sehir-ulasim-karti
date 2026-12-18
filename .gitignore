@@ -1,0 +1,17 @@
+# Sanal ortam ve Python önbelleği
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PyCharm ayarları
+.idea/
+
+# Programın kaydettiği kart verileri (kişisel veri içerir)
+veri/
+sehir_kartlari_veritabani.txt
+
+# İşletim sistemi dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
